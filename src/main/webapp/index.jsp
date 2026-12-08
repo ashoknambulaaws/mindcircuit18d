@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>Ashok Devops Engineer</h1>
+<h1>Devops Engineer</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
