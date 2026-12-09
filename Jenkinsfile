@@ -23,7 +23,7 @@ pipeline {
 				deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
 				credentialsId: 'tomcat-cred', path: '', 
 				url: 'http://ec2-16-179-149-117.ap-southeast-2.compute.amazonaws.com:8090/')], 
-				contextPath: 'pipeline', 
+				contextPath: 'pipeline_new', 
 				war: '**/*.war'
             }
         }		
