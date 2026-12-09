@@ -73,6 +73,6 @@ h1 {
 </head>
 
 <body>
-    <h1>ASHOK Devops New</h1>
+    <h1>ASHOK AWS Devops</h1>
 </body>
 </html>
