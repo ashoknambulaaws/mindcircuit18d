@@ -19,7 +19,7 @@ pipeline {
             steps {
                 echo 'deploy'
 				deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
-				credentialsId: 'tomcat-cre', path: '', 
+				credentialsId: 'tomcat', path: '', 
 				url: 'http://ec2-3-26-62-13.ap-southeast-2.compute.amazonaws.com:8090/')], 
 				contextPath: 'pipelinetest1', 
 				war: '**/*.war'
