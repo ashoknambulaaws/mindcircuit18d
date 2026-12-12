@@ -22,7 +22,7 @@ pipeline {
                 echo 'deploy to container'
 				deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
 				credentialsId: 'tomcat-cred', path: '', 
-				url: 'http://ec2-16-179-149-117.ap-southeast-2.compute.amazonaws.com:8090/')], 
+				url: 'http://ec2-3-26-62-13.ap-southeast-2.compute.amazonaws.com:8090/')], 
 				contextPath: 'Ashok', 
 				war: '**/*.war'
             }
