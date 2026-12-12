@@ -9,21 +9,19 @@ pipeline {
 				url: 'https://github.com/ashoknambulaaws/mindcircuit18d.git'
             }
         }
-		
-        stage('build') {
+        stage('Build') {
             steps {
-                echo 'artifact build'
+                echo 'build'
 				sh 'mvn clean install'
             }
         }
-		
-        stage('deploy to container') {
+        stage('Deploy') {
             steps {
-                echo 'deploy to container'
+                echo 'deploy'
 				deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
-				credentialsId: 'tomcat-cred', path: '', 
+				credentialsId: 'tomcat', path: '', 
 				url: 'http://ec2-3-26-62-13.ap-southeast-2.compute.amazonaws.com:8090/')], 
-				contextPath: 'Ashok', 
+				contextPath: 'pipelinetest1', 
 				war: '**/*.war'
             }
         }		
