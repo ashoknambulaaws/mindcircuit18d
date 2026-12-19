@@ -2,26 +2,28 @@ pipeline {
     agent any
 
     stages {
-        stage('git clone') {
+        stage('Git Clone') {
             steps {
-                echo 'git clone'
+                echo 'Git Repo Clone'
 				git branch: 'main', 
 				url: 'https://github.com/ashoknambulaaws/mindcircuit18d.git'
             }
         }
-        stage('Build') {
+		
+        stage('War File Build') {
             steps {
-                echo 'build'
+                echo 'War File Build'
 				sh 'mvn clean install'
             }
         }
-        stage('Deploy') {
+
+        stage('Deploy to tomcat') {
             steps {
-                echo 'deploy'
+                echo 'Deploy to tomcat'
 				deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
 				credentialsId: 'tomcat', path: '', 
-				url: 'http://ec2-3-26-62-13.ap-southeast-2.compute.amazonaws.com:8090/')], 
-				contextPath: 'pipelinetest1', 
+				url: 'http://ec2-16-178-121-114.ap-southeast-2.compute.amazonaws.com:8090/')], 
+				contextPath: 'pipeline', 
 				war: '**/*.war'
             }
         }		
