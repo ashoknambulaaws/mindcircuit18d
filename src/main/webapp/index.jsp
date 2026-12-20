@@ -73,6 +73,6 @@ h1 {
 </head>
 
 <body>
-    <h1>Command AWS-Devops</h1>
+    <h1>Commandi AWS-Devops</h1>
 </body>
 </html>
