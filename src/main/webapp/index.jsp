@@ -73,6 +73,6 @@ h1 {
 </head>
 
 <body>
-    <h1>Ashok Nambula AWS-Devops</h1>
+    <h1>AWS-Devops</h1>
 </body>
 </html>
